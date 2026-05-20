@@ -265,12 +265,12 @@ if selected_freqs:
 
 # Stats dans la sidebar
 st.sidebar.markdown("---")
-st.sidebar.markdown(f*📊 Mesures :** {len(df_filtered):,}")
-st.sidebar.markdown(f*🕐 Période :** {start_date} → {end_date}")
+st.sidebar.markdown(f"**📊 Mesures :** {len(df_filtered):,}")
+st.sidebar.markdown(f"**🕐 Période :** {start_date} → {end_date}")
 if len(df_filtered) > 0:
-    st.sidebar.markdown(f*💚 Santé moy. :** {df_filtered['health_index'].mean():.1f}%")
-    st.sidebar.markdown(f*📡 SNR moy. :** {df_filtered['snr_db'].mean():.1f} dB")
-    st.sidebar.markdown(f*🌡️ Temp. moy. :** {df_filtered['temperature_c'].mean():.1f} °C")
+    st.sidebar.markdown(f"**💚 Santé moy. :** {df_filtered['health_index'].mean():.1f}%")
+    st.sidebar.markdown(f"**📡 SNR moy. :** {df_filtered['snr_db'].mean():.1f} dB")
+    st.sidebar.markdown(f"**🌡️ Temp. moy. :** {df_filtered['temperature_c'].mean():.1f} °C")
 
 # Liste des instruments dans la sidebar (dépliable)
 with st.sidebar.expander("📋 Liste des instruments disponibles", expanded=False):
